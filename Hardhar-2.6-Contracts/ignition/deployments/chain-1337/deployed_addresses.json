@@ -1,0 +1,7 @@
+{
+  "DeployModule#PollRegistry": "0x9B8397f1B0FEcD3a1a40CdD5E8221Fa461898517",
+  "DeployModule#PoseidonT3": "0x2E1f232a9439C3D459FcEca0BeEf13acc8259Dd8",
+  "DeployModule#SemaphoreVerifier": "0x05d91B9031A655d08E654177336d08543ac4B711",
+  "DeployModule#Semaphore": "0xfeae27388A65eE984F452f86efFEd42AaBD438FD",
+  "DeployModule#PollFactory": "0xe135783649BfA7c9c4c6F8E528C7f56166efC8a6"
+}
